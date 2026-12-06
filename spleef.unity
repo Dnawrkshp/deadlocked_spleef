@@ -427,6 +427,7 @@ MonoBehaviour:
   Stats:
   - Name: Points
     DisplayOnEndGameScoreboard: 1
+    TrackInDzo: 0
     Source: 21
     ValueType: 0
     RoundAggregateType: 0
@@ -435,6 +436,7 @@ MonoBehaviour:
     TrackerSave: 0
   - Name: Squares
     DisplayOnEndGameScoreboard: 1
+    TrackInDzo: 0
     Source: 10
     ValueType: 0
     RoundAggregateType: 1
@@ -443,6 +445,7 @@ MonoBehaviour:
     TrackerSave: 0
   - Name: Time Alive
     DisplayOnEndGameScoreboard: 0
+    TrackInDzo: 0
     Source: 19
     ValueType: 3
     RoundAggregateType: 2
@@ -451,12 +454,22 @@ MonoBehaviour:
     TrackerSave: 0
   - Name: Squares Broken
     DisplayOnEndGameScoreboard: 0
+    TrackInDzo: 1
     Source: 10
     ValueType: 0
     RoundAggregateType: 1
     TrackerSlot: 1
     TrackerType: 0
     TrackerSave: 0
+  - Name: Total Points
+    DisplayOnEndGameScoreboard: 0
+    TrackInDzo: 1
+    Source: 21
+    ValueType: 0
+    RoundAggregateType: 0
+    TrackerSlot: 2
+    TrackerType: 0
+    TrackerSave: 1
 --- !u!1 &91609239
 GameObject:
   m_ObjectHideFlags: 0
@@ -1387,7 +1400,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e17a2ccf71e902840ae1beca4d34117e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MapVersion: 6
+  MapVersion: 7
   MapName: Spleef
   MapAuthor: Dnawrkshp
   MapDescription: 'Welcome back, meatbags! Vox Industries presents: SPLEEF! Blast
@@ -3078,6 +3091,7 @@ MonoBehaviour:
   Shrubs: 1
   Sky: 1
   IncludeInExport: []
+  EmbeddedMobyModelOverrides: []
   TieBrightness: 1
   ShrubBrightness: 1
   TfragBrightness: 1
@@ -3193,21 +3207,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7581ed5df5210f499e7b3548ce5b8ee, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CheckpointEnabled: 1
-  GateEnabled: 1
-  MessagerEnabled: 1
-  MoverEnabled: 1
-  PlatformEnabled: 1
-  ControllerEnabled: 1
-  LaserbeamEnabled: 1
-  LaserEnabled: 1
-  PvarPokeEnabled: 1
-  HackerorbEnabled: 1
-  RadarBlipEnabled: 1
-  HealthProxyEnabled: 1
-  LaunchStreamEnabled: 1
-  HoldableProxyEnabled: 1
-  SoulCollectorEnabled: 1
 --- !u!114 &1444047794
 MonoBehaviour:
   m_ObjectHideFlags: 0
